@@ -3,7 +3,6 @@ const js = require("@eslint/js");
 module.exports = [
   js.configs.recommended,
   {
-    files: ["src/**/*.js"],
     languageOptions: {
       ecmaVersion: "latest",
       sourceType: "commonjs",
@@ -14,7 +13,10 @@ module.exports = [
         module: "readonly",
         require: "readonly"
       }
-    },
+    }
+  },
+  {
+    files: ["src/**/*.js"],
     rules: {
       "no-unused-vars": ["warn", { "argsIgnorePattern": "^_" }],
       "no-console": "off"
